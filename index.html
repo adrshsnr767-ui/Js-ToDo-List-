@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do-List</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <style>
+  #mainTaskDisplayContainer::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  #mainTaskDisplayContainer::-webkit-scrollbar-track {
+    background: #30302E;
+  }
+
+  #mainTaskDisplayContainer::-webkit-scrollbar-thumb {
+    background: #3C3489;
+    border-radius: 10px;
+  }
+</style>
+</head>
+
+<body>
+    <div class="bg-[#1F1F1E] h-screen">
+        <div class="w-full h-auto max-w-[1500px] mx-auto md:px-[10rem] md:py-[5rem]">
+            <div>
+                <div class="w-full bg-[#3C3489] h-auto flex flex-wrap flex-col p-[2rem] md:rounded-t-[22px] gap-5">
+                    <div class="flex justify-between">
+                        <div class="flex flex-col">
+                            <span class="text-[#AFA9EC] text-[19px]">Today's tasks </span>
+                            <span class="text-[white] text-[28px]">Let's get it done 💪</span>
+                            <span class="text-[#AFA9EC] text-[14px] font-semibold">Thursday, Jun 25
+                            </span>
+                        </div>
+                        <div
+                            class="h-[70px] w-[100px] bg-[#534AB7] text-white flex flex-col rounded-[100px] justify-center item-center text-center">
+                            <span class="text-[20px] font-semibold">20% </span>
+                            <span class="text-[#AFA9EC] text-[14px] font-semibold">Done
+                            </span>
+                        </div>
+                    </div>
+                    <div class="w-full h-[5px] bg-[#534AB7] rounded-[5px]"></div>
+
+                    <!-- list body -->
+                </div>
+                <div class="w-full bg-[#30302E] h-[60vh] flex flex-col p-[2rem] md:rounded-b-[22px]">
+                    <div class="relative">
+
+
+                        <!-- kind of header  -->
+                     <div>
+                           <div class="flex gap-5">
+                            <div class="outline-none flex-2 w-full">
+                                <!-- task input -->
+                                <input type="text" id="taskInput"
+                                    class="w-[100%] h-[40px] px-5 bg-[#30302E] border border-[grey] hover:border-[#B0A8A5] rounded-[5px] text-[white]"
+                                    placeholder="What Needs To be done? " />
+                            </div>
+
+                            <div id="addTask"
+                                class="text-[white] w-auto px-[10px] py-[5px] bg-[#30302E] hover:bg-[#262624] transition-all duration-300 border border-[grey] rounded-[5px] flex gap-1 justify-center pt-1 cursor-pointer">
+                                <span>+</span>
+                                <span>Add</span>
+                            </div>
+                        </div>
+
+                        <div class="text-[white] flex justify-between pt-5 flex-wrap gap-5">
+                            <div class="flex gap-3">
+                                <div
+                                    class="text-[white] w-auto px-[10px] py-[5px] flex-1 bg-[#30302E] hover:bg-[#262624] transition-all duration-300 border border-[grey] rounded-[5px] flex gap-3 justify-center pt-1 cursor-pointer">
+                                    ALL
+                                </div>
+                                <div
+                                    class="text-[white] w-auto px-[10px] py-[5px] flex-1 bg-[#30302E] hover:bg-[#262624] transition-all duration-300 border border-[grey] rounded-[5px] flex gap-3 justify-center pt-1 cursor-pointer">
+                                    Active
+                                </div>
+                                <div
+                                    class="text-[white] w-auto px-[10px] py-[5px] flex-1 bg-[#30302E] hover:bg-[#262624] transition-all duration-300 border border-[grey] rounded-[5px] flex gap-3 justify-center pt-1 cursor-pointer">
+                                    Done
+                                </div>
+                            </div>
+                            <div class="flex gap-3 flex-wrap">
+                                <div
+                                    class="text-[#854F0B] font-semibold w-auto px-[10px] py-[5px] flex-1 bg-[#30302E] bg-[#FAEEDA] transition-all duration-300 border border-[grey] rounded-[20px] flex gap-1 justify-center pt-1 cursor-pointer">
+                                    <span>0</span>
+                                    <span>Left</span>
+                                </div>
+                                <div
+                                    class="text-[#0F6E56] w-auto px-[10px] py-[5px] flex-1 bg-[#30302E] bg-[#E1F5EE] transition-all duration-300 border border-[grey] rounded-[20px] flex gap-1 justify-center pt-1 cursor-pointer">
+                                    <span>0</span>
+                                    <span>done</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- kind of body -->
+                     </div>
+     
+                        <div id="mainTaskDisplayContainer" class=" h-[42vh] overflow-auto">
+
+<!-- js here -->
+                          
+                        </div>
+
+
+
+                        <!-- footer kin of -->
+                          <div
+                                class="h-auto w-[200px] bg-[#30302E] inline border border-[grey] rounded-2xl cursor-pointer py-[15px] text-[white] mt-[20px] px-10 hover:bg-[#262624] transition-all duration-300 sticky bottom-0">
+                                Clear completed
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
